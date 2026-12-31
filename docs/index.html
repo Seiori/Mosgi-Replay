@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" class="soon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mosgi Replay: records your League of Legends games</title>
+<meta name="description" content="A free, open source Windows app that records your League of Legends games, marks every kill, death and objective, and saves the best parts as clips.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Mosgi Replay">
+<meta property="og:description" content="Records your League of Legends games and marks every kill, death and objective. Free, open source and only on your PC.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://replay.mosgi.org/">
+<meta property="og:image" content="https://replay.mosgi.org/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://replay.mosgi.org/">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="fonts/sora-latin.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="page.css">
+<script src="page.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="images/logo.webp" alt="" width="32" height="32">Mosgi Replay</a>
+  <nav>
+    <a href="https://mosgi.org">Mosgi</a>
+    <a href="https://github.com/Seiori/mosgi-replay">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="opening">
+    <h1>Play your game. The good parts are already marked.</h1>
+    <div class="offer">
+      <p>Mosgi Replay records your League of Legends games by itself and marks every kill, death and objective, so you can jump straight to them and share the best ones.</p>
+      <div class="actions">
+        <a class="button download" href="https://github.com/Seiori/mosgi-replay/releases/latest/download/Mosgi-Replay-Setup.exe">Download for Windows</a>
+        <span class="waiting">Coming soon for Windows</span>
+        <span>Free and open source</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="player" aria-label="Try it on a real game">
+    <img class="frame" src="images/penta.webp" width="1600" height="900" alt="Penta kill at 8:00 in a recorded game">
+    <div class="moments">
+      <h2>Pick a moment</h2>
+      <button type="button" data-picture="kill" data-at="213"><time>3:33</time><span class="faces"><img src="images/lux.webp" alt=""></span><span>Killed Lux</span></button>
+      <button type="button" data-picture="double" data-at="349"><time>5:49</time><span class="faces"><img src="images/nautilus.webp" alt=""><img src="images/swain.webp" alt=""></span><span>Double kill</span></button>
+      <button type="button" data-picture="penta" data-at="480" aria-pressed="true"><time>8:00</time><span class="faces"><img src="images/veigar.webp" alt=""><img src="images/lux.webp" alt=""><img src="images/nautilus.webp" alt=""><img src="images/swain.webp" alt=""><img src="images/kaisa.webp" alt=""></span><span>Penta kill</span></button>
+      <button type="button" data-picture="triple" data-at="666"><time>11:05</time><span class="faces"><img src="images/lux.webp" alt=""><img src="images/veigar.webp" alt=""><img src="images/kaisa.webp" alt=""></span><span>Triple kill</span></button>
+      <button type="button" data-picture="inhibitor" data-at="941"><time>15:41</time><span class="faces"><img src="images/veigar.webp" alt=""><img src="images/lux.webp" alt=""></span><span>Inhibitor down</span></button>
+      <button type="button" data-picture="last" data-at="988"><time>16:28</time><span class="faces"><img src="images/veigar.webp" alt=""><img src="images/swain.webp" alt=""><img src="images/lux.webp" alt=""></span><span>Triple kill</span></button>
+      <p>One real game. Names and chat are blurred here, not in the app.</p>
+    </div>
+    <div class="timeline" data-length="1065">
+      <svg viewBox="0 0 1065 100" preserveAspectRatio="none" aria-hidden="true">
+        <clipPath id="ahead"><rect width="1065" height="70.2"/></clipPath>
+        <clipPath id="behind"><rect y="70.2" width="1065" height="29.8"/></clipPath>
+        <defs><g id="gold">
+          <path class="area" d="M0 70.2H60L120 80.8 180 87.8 240 96 300 71.8 360 74.2 420 72.8 480 64.5 540 73.7 600 74.8 660 78.6 720 82.4 780 70.1 840 66.8 900 66.7 960 30.6 1020 20.7 1065 4V70.2Z"/>
+          <path class="lead" d="M0 70.2H60L120 80.8 180 87.8 240 96 300 71.8 360 74.2 420 72.8 480 64.5 540 73.7 600 74.8 660 78.6 720 82.4 780 70.1 840 66.8 900 66.7 960 30.6 1020 20.7 1065 4"/>
+        </g></defs>
+        <use href="#gold" class="good" clip-path="url(#ahead)"/>
+        <use href="#gold" class="bad" clip-path="url(#behind)"/>
+        <path class="ticks good" d="M144 0v14M213 0v14M232 0v14M260 0v14M268 0v14M275 0v14M342 0v14M349 0v14M353 0v14M362 0v14M368 0v14M461 0v14M464 0v14M467 0v14M470 0v14M480 0v14M492 0v14M533 0v14M543 0v14M560 0v14M564 0v14M653 0v14M657 0v14M665 0v14M684 0v14M750 0v14M758 0v14M761 0v14M789 0v14M799 0v14M811 0v14M872 0v14M878 0v14M889 0v14M915 0v14M923 0v14M934 0v14M939 0v14M948 0v14M977 0v14M982 0v14M988 0v14M1025 0v14M1034 0v14M1037 0v14"/>
+        <path class="ticks bad" d="M105 86v14M107 86v14M153 86v14M162 86v14M205 86v14M215 86v14M228 86v14M235 86v14M303 86v14M338 86v14M352 86v14M367 86v14M453 86v14M470 86v14M493 86v14M531 86v14M561 86v14M566 86v14M647 86v14M651 86v14M659 86v14M689 86v14M706 86v14M811 86v14M813 86v14M824 86v14M830 86v14M834 86v14M948 86v14M965 86v14M977 86v14M994 86v14"/>
+      </svg>
+      <i class="playhead"></i>
+    </div>
+    <p class="key"><span class="good">Your team’s kills</span><span class="bad">Their kills</span><span>The line is your team’s gold lead</span></p>
+  </section>
+
+  <section class="wide">
+    <div class="words">
+      <h2>Your match history, with the video attached</h2>
+      <p>Every game is there when you get back to the client, with the scoreboard, items and tags such as “Penta kill”. Filter by a tag to find that one game from last week.</p>
+      <p>You choose how much space recordings get. When it’s full, the oldest ones go first.</p>
+    </div>
+    <div class="slide" tabindex="0" role="region" aria-label="Scoreboard picture"><img class="shot" src="images/board.webp" width="2048" height="647" loading="lazy" alt="A recorded game in Mosgi Replay with both teams’ items, score, gold and damage"></div>
+  </section>
+
+  <section class="pair">
+    <img class="shot" src="images/clips.webp" width="1362" height="578" loading="lazy" alt="The Highlights page with a saved full game and a saved double kill">
+    <div class="words">
+      <h2>Clips you can paste straight into Discord</h2>
+      <p>Set a start and an end to cut a clip, or let the app save every penta for you. Share makes a small copy, ready to paste.</p>
+      <p>Something funny happened that isn’t a kill? Press F8 during the game to mark it.</p>
+      <p>Saved clips and games are never deleted for you.</p>
+    </div>
+  </section>
+
+  <section class="pair flipped">
+    <img class="shot narrow" src="images/sound.webp" width="534" height="690" loading="lazy" alt="Separate volume sliders for the game, microphone, Discord and Spotify">
+    <div class="words">
+      <h2>Turn down the music after the game</h2>
+      <p>The game, your microphone and every other program you can hear each get their own sound track. Mute your music in a clip and keep your friends’ reaction.</p>
+      <p>Calls are recorded too, so let your friends know.</p>
+    </div>
+  </section>
+
+  <section class="facts">
+    <h2>What it does on your PC</h2>
+    <dl>
+      <div><dt>Your games stay with you</dt><dd>No account, no server and no ads. Nothing is uploaded. The app only goes online to get new versions from GitHub, and you can turn that off.</dd></div>
+      <div><dt>It stays out of the game</dt><dd>It shows nothing while you play and gives no advice. It never changes anything in the game or the League client.</dd></div>
+      <div><dt>What it reads</dt><dd>While you play, the live game data that League offers on your own PC. From the League client: game state, champion select, lobby, ranked, match history and the end-of-game screen.</dd></div>
+      <div><dt>How it records</dt><dd>Your graphics card’s video encoder does the work. A 30-minute game takes about 3 GB at 1080p or 5 GB at 1440p.</dd></div>
+    </dl>
+  </section>
+
+  <section class="install">
+    <div class="words">
+      <h2>Install it once</h2>
+      <p>You need 64-bit Windows 10 (version 2004) or later. It waits in the tray, starts recording when a game starts, and updates itself, never during a game.</p>
+      <p>Windows may warn you because the setup file isn’t signed yet. Choose More info, then Run anyway. You can also <a href="https://github.com/Seiori/mosgi-replay">read the code and build it yourself</a>.</p>
+    </div>
+    <div class="actions">
+      <a class="button download" href="https://github.com/Seiori/mosgi-replay/releases/latest/download/Mosgi-Replay-Setup.exe">Download for Windows</a>
+      <span class="waiting">Coming soon for Windows</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Mosgi Replay isn’t endorsed by Riot Games and doesn’t reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  <p>Mosgi Replay was created under Riot Games’ “Legal Jibber Jabber” policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</p>
+  <p><a href="https://github.com/Seiori/mosgi-replay/blob/main/LICENSE">GPL 3 licence</a> <a href="https://github.com/Seiori/mosgi-replay/issues">Report a problem</a> <a href="https://mosgi.org">Mosgi</a></p>
+</footer>
+</body>
+</html>

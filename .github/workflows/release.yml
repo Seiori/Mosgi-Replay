@@ -1,0 +1,46 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+env:
+  MPV_DATE: "20261210"
+  MPV_SHA256: 9f7cb0c52e4e1297aa5ab2e33fe59273b81646a8d93b9361042d8d4c875d3af5
+  MPV_COMMIT: afd386480c
+  FFMPEG_COMMIT: a08586ab6
+  MPV_BUILD_COMMIT: 75033c1e5b207aee88d0c44a5839331ba64dfb5d
+jobs:
+  installer:
+    runs-on: windows-2025
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check that the tag matches the version
+        run: grep "^version = \"${GITHUB_REF_NAME#v}\"" Cargo.toml
+      - name: Get mpv
+        run: |
+          file=mpv-dev-x86_64-$MPV_DATE-git-$MPV_COMMIT.7z
+          check() { echo "$MPV_SHA256  $file" | sha256sum --check; }
+          if gh release download "mpv-$MPV_DATE" --pattern "$file"; then
+            check
+          else
+            get() { curl -fL --retry 3 -o "$1" "https://github.com/$2"; }
+            get "$file" "shinchiro/mpv-winbuild-cmake/releases/download/$MPV_DATE/$file"
+            check
+            get mpv-source.zip "mpv-player/mpv/archive/$MPV_COMMIT.zip"
+            get ffmpeg-source.zip "FFmpeg/FFmpeg/archive/$FFMPEG_COMMIT.zip"
+            get mpv-build-source.zip "shinchiro/mpv-winbuild-cmake/archive/$MPV_BUILD_COMMIT.zip"
+            gh release create "mpv-$MPV_DATE" "$file" ./*-source.zip --prerelease \
+              --title "mpv $MPV_DATE, only for building" \
+              --notes "Mosgi Replay already has this inside. It is here for building the app, with its source code."
+          fi
+          7z e "$file" -olibs libmpv-2.dll -r
+      - name: Build the installer
+        run: '"/c/Program Files (x86)/Inno Setup 6/ISCC.exe" installer.iss'
+      - name: Draft the release
+        run: gh release create "$GITHUB_REF_NAME" target/installer/Mosgi-Replay-Setup.exe --draft --generate-notes

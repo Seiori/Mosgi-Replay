@@ -1,0 +1,8 @@
+Mosgi Replay plays and converts recordings with libmpv-2.dll. It contains mpv, FFmpeg,
+x264, x265 and other libraries, and as a whole is under the GNU General Public License,
+version 3. The full text is in LICENSE.txt, in the folder above this one.
+
+Version:      mpv v0.42.0-269-gafd386480, FFmpeg a08586ab6
+Built by:     https://github.com/shinchiro/mpv-winbuild-cmake (release 20261210,
+              commit 75033c1e5b207aee88d0c44a5839331ba64dfb5d)
+Source code:  in the release called mpv-20261210, beside the releases of Mosgi Replay
